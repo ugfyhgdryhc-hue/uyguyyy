@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Studio — MOVA</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/studio.css"></head>
+<body class="studio">
+<video id="camera" autoplay playsinline muted></video><canvas id="stage" aria-label="Çalma alanı"></canvas>
+<header class="nav"><a class="brand" href="index.html">mova<span>®</span></a><nav><a class="active" href="studio.html">Studio</a><a href="learn.html">Nasıl çalışır?</a></nav><a class="nav-cta" href="index.html">Ana sayfa <b>↗</b></a></header>
+<p id="status" role="status">Sol el bas, sağ el melodi. Başlat’a dokun.</p>
+<div id="panel" hidden>
+<label>Kalite<select id="quality"><option value="0">Otomatik</option><option value="480">Pil tasarrufu · 480p</option><option value="720">Dengeli · 720p</option><option value="1080">Yüksek · 1080p</option><option value="1440">Ultra · 1440p</option></select></label>
+<label>Kamera FPS<select id="fps"><option>24</option><option selected>30</option><option>60</option></select></label>
+<label>Takip FPS<select id="track"><option selected>24</option><option>30</option><option>60</option></select></label>
+<label>Nota modu<select id="mode"><option value="easy">Kolay</option><option value="free">Serbest</option></select></label>
+<label>Ses düzeyi<input id="volume" type="range" min="0" max="100" value="55"></label>
+<small id="actual">Gerçek kamera değerleri başlatınca görünür.</small></div>
+<footer><button id="start">Başlat</button><select id="sound" aria-label="Ses"><option value="space">Soft Space</option><option value="pulse">Deep Pulse</option><option value="glass">Glass Garden</option></select><button id="settings" aria-expanded="false">Ayarlar</button></footer>
+<script type="module" src="js/studio.js"></script></body></html>
